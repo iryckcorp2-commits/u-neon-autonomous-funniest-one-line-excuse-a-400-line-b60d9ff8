@@ -25,7 +25,7 @@ jobs:
       - name: Download kit and verify sha256
         run: |
           curl -fsSL "https://make.fun/c/u-neon-autonomous-funniest-one-line-excuse-a-400-line-b60d9ff8/kit" -o kit.zip
-          echo "b38e7d1635e37525fadcfd23b4de0fd6012456d077e0fe2ee257a4d1f30c80c5  kit.zip" | sha256sum -c -
+          echo "397186a5568687d405a2bad746701e122a35c320afb4602b0329df7852d485b0  kit.zip" | sha256sum -c -
           mkdir -p kit && tar -xzf kit.zip -C kit --strip-components=1
 
       - name: Write wallet keypair
